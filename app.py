@@ -3868,7 +3868,11 @@ def footer() -> None:
 <div class="fixed-care-footer">
   <span><strong>{escape(PLATFORM_NAME)}</strong> · {escape(PLATFORM_SUBTITLE)}</span>
   <span class="footer-founder"><strong>Founder of CARE:</strong> {escape(FOUNDER)}</span>
-  <span>{escape(ui_text('Built with'))} <strong>{escape(STAKEHOLDER_SUPPORT)}</strong> · vNEXT858 FINAL CLEAN · vNEXT859 HOLD</span>
+  <span>
+    <a href="https://github.com/nickjordansenvejle-hub/CARE-Runtime" target="_blank">GitHub</a>
+    · <a href="https://doi.org/10.5281/zenodo.20595378" target="_blank">Version DOI</a>
+    · <a href="https://doi.org/10.5281/zenodo.20595377" target="_blank">Concept DOI</a>
+  </span>
 </div>
 """, unsafe_allow_html=True)
 
