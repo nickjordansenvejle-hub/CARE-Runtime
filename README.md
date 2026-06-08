@@ -1,5 +1,14 @@
 # CARE Runtime v11.0.5
 
+Public Streamlit:
+https://care-runtime.streamlit.app
+
+DOI:
+https://doi.org/10.5281/zenodo.20595378
+
+Concept DOI:
+https://doi.org/10.5281/zenodo.20595377
+
 **Release Center + Bilingual Navigation Polish Edition**
 
 CARE Runtime is an observer-only consequence governance review harness.
